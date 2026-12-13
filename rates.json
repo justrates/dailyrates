@@ -1,177 +1,177 @@
 {
+  "pesa": {
+    "buy_rate": 1096.9999999999854,
+    "sell_rate": 1026,
+    "updated_at": "2026-12-13T18:32:39.649Z"
+  },
   "lemfi": {
     "buy_rate": 1106.06,
     "sell_rate": 1023,
-    "updated_at": "2026-12-13T03:21:10.881Z"
-  },
-  "pesa": {
-    "buy_rate": 1096.9999999999854,
-    "sell_rate": 1025.5,
-    "updated_at": "2026-12-13T03:21:11.025Z"
+    "updated_at": "2026-12-13T18:32:39.697Z"
   },
   "cadremit": {
-    "buy_rate": 1084,
-    "sell_rate": 1036,
-    "updated_at": "2026-12-13T03:21:11.197Z"
+    "buy_rate": 1080,
+    "sell_rate": 1032,
+    "updated_at": "2026-12-13T18:32:39.708Z"
   },
   "yolat": {
     "buy_rate": 1080,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:11.268Z"
+    "updated_at": "2026-12-13T18:32:40.072Z"
   },
   "revve": {
     "buy_rate": 1054,
     "sell_rate": 1026,
-    "updated_at": "2026-12-13T03:21:11.387Z"
+    "updated_at": "2026-12-13T18:32:40.696Z"
   },
   "compa_lemfi": {
     "buy_rate": 1106.599994754716,
     "sell_rate": 1023,
-    "updated_at": "2026-12-13T03:21:12.001Z"
+    "updated_at": "2026-12-13T18:32:41.558Z"
   },
   "compa_pesa": {
     "buy_rate": 1096.4900257784805,
-    "sell_rate": 1025.5,
-    "updated_at": "2026-12-13T03:21:12.001Z"
+    "sell_rate": 1026,
+    "updated_at": "2026-12-13T18:32:41.558Z"
   },
   "compa_africhange": {
     "buy_rate": 1095.0000109500002,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_qwid": {
-    "buy_rate": 1084.5986984815618,
-    "sell_rate": 1021.96,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "buy_rate": 1085.7763300760043,
+    "sell_rate": 1023.45,
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_cadremit": {
-    "buy_rate": 1084.0000294848007,
-    "sell_rate": 1036,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "buy_rate": 1080.0000302400008,
+    "sell_rate": 1032,
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_yolat": {
     "buy_rate": 1080.0000302400008,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_yousend": {
     "buy_rate": 1064.9600043620762,
     "sell_rate": 1024,
-    "updated_at": "2026-12-13T03:21:12.002Z"
-  },
-  "compa_payva": {
-    "buy_rate": 1060.0000296800008,
-    "sell_rate": 1030,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_korrency": {
     "buy_rate": 1060.0000296800008,
     "sell_rate": 1027,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
+  },
+  "compa_payva": {
+    "buy_rate": 1060.0000296800008,
+    "sell_rate": 1030,
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_quickcollects": {
     "buy_rate": 1058.2000503914865,
     "sell_rate": 1026,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_expedier": {
     "buy_rate": 1056.9999930238,
     "sell_rate": 1026,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_revveme": {
     "buy_rate": 1054.0000037944,
     "sell_rate": 1026,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_paper": {
     "buy_rate": 1054.0000037944,
     "sell_rate": 1027,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_wise": {
     "buy_rate": 1090,
     "sell_rate": 1040,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_moneygram": {
     "buy_rate": 1077.55,
     "sell_rate": 1027.55,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.559Z"
   },
   "compa_veloremit": {
     "buy_rate": 1077.1,
     "sell_rate": 1027.1,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.560Z"
   },
   "compa_taptap_send": {
     "buy_rate": 1075,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "updated_at": "2026-12-13T18:32:41.560Z"
   },
   "compa_remitly": {
-    "buy_rate": 1073.8200000000002,
-    "sell_rate": 1023.82,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "buy_rate": 1073.62,
+    "sell_rate": 1023.62,
+    "updated_at": "2026-12-13T18:32:41.560Z"
   },
   "compa_paysend": {
-    "buy_rate": 1067.19,
-    "sell_rate": 1017.19,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "buy_rate": 1067.78,
+    "sell_rate": 1017.78,
+    "updated_at": "2026-12-13T18:32:41.560Z"
   },
   "compa_profee": {
-    "buy_rate": 1065.06,
-    "sell_rate": 1015.06,
-    "updated_at": "2026-12-13T03:21:12.002Z"
+    "buy_rate": 1066.8,
+    "sell_rate": 1016.8,
+    "updated_at": "2026-12-13T18:32:41.560Z"
   },
   "compa_worldremit": {
     "buy_rate": 1058.85,
     "sell_rate": 1008.85,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_sendwave": {
     "buy_rate": 1058.85,
     "sell_rate": 1008.85,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_western_union": {
-    "buy_rate": 1041.23,
-    "sell_rate": 991.23,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "buy_rate": 1041.28,
+    "sell_rate": 991.28,
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_remitbee": {
-    "buy_rate": 1008.13,
-    "sell_rate": 958.13,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "buy_rate": 1010.03,
+    "sell_rate": 960.03,
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_ria": {
     "buy_rate": 1006.38,
     "sell_rate": 956.38,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_instarem": {
     "buy_rate": 1003.21,
     "sell_rate": 953.21,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "compa_dahabshiil": {
     "buy_rate": 969.16,
     "sell_rate": 919.16,
-    "updated_at": "2026-12-13T03:21:12.006Z"
+    "updated_at": "2026-12-13T18:32:41.562Z"
   },
   "taptap_send": {
     "buy_rate": 1105,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:15.994Z"
+    "updated_at": "2026-12-13T18:32:45.446Z"
   },
   "africhange": {
     "buy_rate": 1095,
     "sell_rate": 1025,
-    "updated_at": "2026-12-13T03:21:17.915Z"
+    "updated_at": "2026-12-13T18:32:47.280Z"
   },
   "sendwave": {
     "buy_rate": 1088.85,
     "sell_rate": 1008.85,
-    "updated_at": "2026-12-13T03:21:18.943Z"
+    "updated_at": "2026-12-13T18:32:48.815Z"
   }
 }
